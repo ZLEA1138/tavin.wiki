@@ -5,7 +5,7 @@ Welcome to the tavin wiki!
 
 ### Wood/Related
 * Logs
-** Ferrumwood Log
+>  Ferrumwood Log
 ** Marshtree Log
 ** Oki Log
 ** Palm Log
