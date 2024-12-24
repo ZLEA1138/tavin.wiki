@@ -43,6 +43,7 @@ Welcome to the tavin wiki!
 * Desert Sandstone
 
 ### Minerals
+* Block of Aereus
 * Block of Aurum
 * Block of Coal
 * Block of Cuprum
@@ -110,9 +111,9 @@ Welcome to the tavin wiki!
   * Wolfram Ore
 
 ### Plant
-* Groundroots
 * Firemelon
 * Grass
+* Groundroots
 * Pring Shoot
 * Reeds
 * Ricebeans
@@ -245,24 +246,92 @@ Welcome to the tavin wiki!
 # Items
 ## Equipment
 ### Tools/Weapons
+* Axe
+* Bow
+* Fishing Rod
+* Flint and Ferrum
+* Grenade
+* Guns
+  * CR-12 Shotgun
+  * CR-15 Rifle
+  * FP-19 Pistol
+  * FR-20 Rotary Cannon
+  * FC-37 Carbine
+  * CFC-38 RCWS
+  * FC-53 Carbine
+  * VFP-1118 Rifle
+  * VFS-2205 Pistol
+* Hoe
+* Keycard
+* Pickaxe
+* Shears
+* Shovel
+* Sword
 
 ### Ammunition
+* Arrow
 
 ### Armor/Wearable
+* Head
+  * Federation Trooper Helmet
+  * Fremian Helmet
+  * Leather Helmet
+* Chest
+  * Federation Trooper Chestplate
+  * Fremian Chestplate
+  * Leather Chestplate
+* Legs
+  * Federation Trooper Leggings
+  * Fremian Leggings
+  * Leather Leggings
+* Feet
+  * Federation Trooper Boots
+  * Fremian Boots
+  * Leather Boots
+* Shield
+  * Riot Shield
+  * Wooden Shield
 
 ## Utilities
 ### Aesthetic
+* Armor Stand
+  * Locked Armor Stand
+* Item Frame
+* Painting
 
 ### Buckets
+* Bucket
+* Lava Bucket
+* Water Bucket
 
 ### Bottles
+* Glass Bottle
+* Water Bottle
 
 ### Informational
+* Binoculars
+* Book
+  * Written Book
+* Clock
+* Compass
+* GPS
+* Name Tag
+
+### Sound Drives
 
 ### Other utility
+* Bowl
+* Fertilizer
+* Lead
+* Saddle
 
 ## Food
 ### Natural
+* Firemelon Slice
+* Groundroot
+* Ruberberries
+* Spicecorn
+* Wungu Fruit
 
 ### Raw meat
 
@@ -274,15 +343,78 @@ Welcome to the tavin wiki!
 
 ## Ingredients
 ### Seeds
+* Firemelon Seeds
+* Ricebean Seeds
+* Strandflower Seeds
+* Wheat Seeds
 
 ### Raw materials
+* Adamas Crystals
+  * Blue Adamas Crystal
+  * Green Adamas Crystal
+  * Purple Adamas Crystal
+  * Red Adamas Crystal
+  * Yellow Adamas Crystal
+* Bellus Hide
+* Bone
+* Clay Ball
+* Coal
+* Eggs
+  * Pullum Egg
+* Feather
+* Flint
+* Honeycomb
+* Leather
+* Raw Aurum
+* Raw Cuprum
+* Raw Ferrum
+* Raw Stannum
+* Raw Uran
+* Raw Wolfram
+* Spicecorn
+* Stick
+* Strandflower
+* String
+* Wheat
 
 ### Processed
+* Aereus Ingot
+* Aurum Ingot
+* Aurum Nugget
+* Book
+* Brick
+* Charcoal
+* Cuprum Ingot
+* Ferrum Ingot
+* Ferrum Nugget
+* Glue
+* Paper
+* Stannum Ingot
+* Sugar
+* Uran Ingot
+* Wolfram Ingot
 
 ### Dyes
+* White Dye
+* Light Gray Dye
+* Gray Dye
+* Black Dye
+* Brown Dye
+* Red Dye
+* Orange Dye
+* Yellow Dye
+* Light Green Dye
+* Green Dye
+* Cyan Dye
+* Light Blue Dye
+* Blue Dye
+* Purple Dye
+* Magenta Dye
+* Pink Dye
 
 ## Creative or commands only
 ### Creative only
+* Spawn Eggs
 
 ### Commands only
 
