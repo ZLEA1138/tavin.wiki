@@ -421,10 +421,22 @@ Welcome to the tavin wiki!
 # Entities
 ## Mobs
 ### Passive
+* Bellus
+* Bovis
+* Felis
+* Mus
+* Porcus
+* Pullum
+* Schaap
+* Tavinite
+  * Trader
 
 ### Neutral
+* Apis
+* Tavinbear
 
 ### Hostile
+* War Drone
 
 ### Bosses
 
@@ -436,3 +448,32 @@ Welcome to the tavin wiki!
 ### Stationary objects
 
 ### Miscellaneous
+
+# Biomes
+## Tavin
+### Landforms
+* Beach
+
+### Snowy
+* Tundra
+
+### Cold
+* Pine Forest
+
+### Temperate/Lush
+* Forest
+  * Oki Forest
+* Fungusland
+* Grassland
+* Prairie
+* Swamp
+
+### Dry/Warm
+* Desert
+* Savanna
+* Scorched Wastes
+
+### Aquatic
+* Ocean
+
+### Caves
