@@ -10,7 +10,7 @@ Welcome to the tavin wiki!
   * Pine Log
   * Sana Log
   * Scorched Log
-  * Wungu Log
+  * Wungu Log (sb_core:log_wungu)
 * Stripped Logs
   * Stripped Marshtree Log
   * Stripped Oki Log
@@ -28,7 +28,7 @@ Welcome to the tavin wiki!
   * Wungu Planks
 
 ### Stone-based
-* Stone
+* Stone (sb_core:stone)
 * Cobblestone
   * Mossy Cobblestone
 * Smooth Stone
@@ -87,11 +87,11 @@ Welcome to the tavin wiki!
 ## Natural
 ### Soil
 * Clay
-* Dirt
-  * Grass Block
+* Dirt (sb_core:dirt)
+  * Grass Block (sb_core:dirt_grass)
 * Gravel
 * Mud
-* Sand
+* Sand (sb_core:sand)
 * Desert Sand
 
 ### Decorative rock
@@ -156,7 +156,7 @@ Welcome to the tavin wiki!
 * Lava
 * Snow
   * Slow Block
-* Water
+* Water (sb_core:water_source, sb_core:water_flowing)
 
 ### Non-physical
 * Fire
