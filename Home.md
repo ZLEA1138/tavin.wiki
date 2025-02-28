@@ -91,7 +91,6 @@ Welcome to the tavin wiki!
   * Dirt Path
   * Forest Grass Block
   * Mycelium Block
-  * Pine Forest Grass Block
   * Plains Grass Block (sb_core:dirt_grass)
   * Prairie Grass Block
   * Swamp Grass Block
