@@ -88,7 +88,16 @@ Welcome to the tavin wiki!
 ### Soil
 * Clay
 * Dirt (sb_core:dirt)
-  * Grass Block (sb_core:dirt_grass)
+  * Dirt Path
+  * Forest Grass Block
+  * Mycelium Block
+  * Pine Forest Grass Block
+  * Plains Grass Block (sb_core:dirt_grass)
+  * Prairie Grass Block
+  * Swamp Grass Block
+  * Savanna Grass Block
+* Dry Dirt
+* Scorched Dirt
 * Gravel
 * Mud
 * Sand (sb_core:sand)
@@ -433,7 +442,6 @@ Welcome to the tavin wiki!
 
 ### Temperate/Lush
 * Forest
-* Oki Forest
 * Fungusland
 * Plains
 * Prairie
