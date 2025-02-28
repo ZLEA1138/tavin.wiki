@@ -433,9 +433,9 @@ Welcome to the tavin wiki!
 
 ### Temperate/Lush
 * Forest
-  * Oki Forest
+* Oki Forest
 * Fungusland
-* Grassland
+* Plains
 * Prairie
 * Swamp
 
