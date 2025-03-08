@@ -89,12 +89,13 @@ Welcome to the tavin wiki!
 * Clay
 * Dirt (sb_core:dirt)
   * Dirt Path
-  * Forest Grass Block
+  * Forest Grass Block (sb_core:dirt_grass_forest)
   * Mycelium Block
-  * Plains Grass Block (sb_core:dirt_grass)
+  * Plains Grass Block (sb_core:dirt_grass_plains)
   * Prairie Grass Block
   * Swamp Grass Block
-  * Savanna Grass Block
+  * Savanna Grass Block (sb_core:dirt_grass_savanna)
+  * Snowy Grass Block (sb_core:dirt_grass_snow)
 * Dry Dirt
 * Scorched Dirt
 * Gravel
