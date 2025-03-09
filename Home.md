@@ -111,14 +111,14 @@ Welcome to the tavin wiki!
 
 ### Ore/Mineral
 * Ore
-  * Adamas Ore
-  * Aurum Ore
-  * Coal Ore
-  * Cuprum Ore
-  * Ferrum Ore
-  * Stannum Ore
-  * Uran Ore
-  * Wolfram Ore
+  * Adamas Ore (minerals:stone_ore_adamas)
+  * Aurum Ore (minerals:stone_ore_aurem)
+  * Coal Ore (minerals:stone_ore_coal)
+  * Cuprum Ore (minerals:stone_ore_cuprum)
+  * Ferrum Ore (minerals:stone_ore_ferrum)
+  * Stannum Ore (minerals:stone_ore_stannum)
+  * Uran Ore (minerals:stone_ore_uran)
+  * Wolfram Ore (minerals:stone_ore_wolfram)
 
 ### Plant
 * Firemelon
@@ -331,11 +331,11 @@ Welcome to the tavin wiki!
 
 ### Raw materials
 * Adamas Crystals
-  * Blue Adamas Crystal
-  * Green Adamas Crystal
-  * Purple Adamas Crystal
-  * Red Adamas Crystal
-  * Yellow Adamas Crystal
+  * Blue Adamas Crystal (minerals:adamas_crystal_blue)
+  * Green Adamas Crystal (minerals:adamas_crystal_green)
+  * Purple Adamas Crystal (minerals:adamas_crystal_purple)
+  * Red Adamas Crystal (minerals:adamas_crystal_red)
+  * Yellow Adamas Crystal (minerals:adamas_crystal_yellow)
 * Bellus Hide
 * Bone
 * Clay Ball
@@ -346,7 +346,7 @@ Welcome to the tavin wiki!
 * Flint
 * Honeycomb
 * Leather
-* Raw Aurum
+* Raw Aurum (minerals:aurem_raw)
 * Raw Cuprum
 * Raw Ferrum
 * Raw Stannum
@@ -360,8 +360,8 @@ Welcome to the tavin wiki!
 
 ### Processed
 * Aereus Ingot
-* Aurum Ingot
-* Aurum Nugget
+* Aurum Ingot (minerals:aurem_ingot)
+* Aurum Nugget (minerals:aurem_nugget)
 * Book
 * Brick
 * Charcoal
