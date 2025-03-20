@@ -196,6 +196,8 @@ Welcome to the tavin wiki!
   * Wooden Ladder
 
 ### Technical/Mechanical
+* Button
+* Delayer
 * Doors
   * Ferrum Door
   * Wooden Door
@@ -213,9 +215,31 @@ Welcome to the tavin wiki!
   * Sana Fence Gate
   * Wungu Fence Gate
 * Hopper
+* Lever
+* Logic Gates
+  * NOT Gate
+  * AND Gate
+  * NAND Gate
+  * OR Gate
+  * NOR Gate
+  * XOR Gate
+* Note Block
+* Observer
+* Piston
+  * Sticky Piston
+* Pressure Plate
 * Rail
   * Brake Rail
   * Powered Rail
+* Solar Panel
+* Uran Reactor
+* Water Turbine
+* Wire
+  * Insulated Wire
+  * Insulated Wire T-Junction
+  * Insulated Wire Crossing
+  * Insulated Wire Corner
+  * Vertical Wire
 
 ## Creative or commands only
 ### Creative only
