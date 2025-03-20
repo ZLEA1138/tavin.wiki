@@ -254,7 +254,6 @@ Welcome to the tavin wiki!
 * Axe
 * Bow
 * Fishing Rod
-* Flint and Ferrum
 * Grenade
 * Guns
   * CR-12 Shotgun
@@ -271,6 +270,7 @@ Welcome to the tavin wiki!
 * Pickaxe
 * Shears
 * Shovel
+* Sparker
 * Sword
 
 ### Ammunition
