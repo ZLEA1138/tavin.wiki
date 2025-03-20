@@ -25,7 +25,7 @@ Welcome to the tavin wiki!
   * Palm Planks
   * Pine Planks
   * Sana Planks
-  * Wungu Planks
+  * Wungu Planks (sb_core:planks_wungu)
 
 ### Stone-based
 * Stone (sb_core:stone)
@@ -362,12 +362,12 @@ Welcome to the tavin wiki!
   * Yellow Adamas Crystal (minerals:adamas_crystal_yellow)
 * Bellus Hide
 * Bone
-* Clay Ball
+* Clay Lump (sb_core:clay_lump)
 * Coal
 * Eggs
   * Pullum Egg
 * Feather
-* Flint
+* Flint (sb_core:flint)
 * Honeycomb
 * Leather
 * Raw Aurum (minerals:aurem_raw)
@@ -377,7 +377,7 @@ Welcome to the tavin wiki!
 * Raw Uran
 * Raw Wolfram
 * Spicecorn
-* Stick
+* Stick (sb_core:stick)
 * Strandflower
 * String
 * Wheat
