@@ -262,20 +262,20 @@ Welcome to the tavin wiki!
   * Wolfram Pickaxe (sb_tools:pick_wolfram)
 * Shears
 * Shovel
-  * Wooden Shovel
-  * Stone Shovel
-  * Aereus Shovel
-  * Ferrum Shovel
-  * Aurem Shovel
-  * Wolfram Shovel
+  * Wooden Shovel (sb_tools:shovel_wood)
+  * Stone Shovel (sb_tools:shovel_stone)
+  * Aereus Shovel (sb_tools:shovel_aereus)
+  * Ferrum Shovel (sb_tools:shovel_ferrum)
+  * Aurem Shovel (sb_tools:shovel_aurem)
+  * Wolfram Shovel (sb_tools:shovel_wolfram)
 * Sparker
 * Sword
-  * Wooden Sword
-  * Stone Sword
-  * Aereus Sword
-  * Ferrum Sword
-  * Aurem Sword
-  * Wolfram Sword
+  * Wooden Sword (sb_tools:sword_wood)
+  * Stone Sword (sb_tools:sword_stone)
+  * Aereus Sword (sb_tools:sword_aereus)
+  * Ferrum Sword (sb_tools:sword_ferrum)
+  * Aurem Sword (sb_tools:sword_aurem)
+  * Wolfram Sword (sb_tools:sword_wolfram)
 
 ### Ammunition
 * Arrow
