@@ -36,11 +36,15 @@ Welcome to the tavin wiki!
   * Mossy Stone Bricks (sb_core:stone_brick_mossy)
 
 ### From Tavin
-* Bricks
-* Packed Mud
-  * Mud Bricks
-* Sandstone
-* Desert Sandstone
+* Bricks (sb_core:bricks)
+* Packed Mud (sb_core:mud_packed)
+  * Mud Bricks (sb_core:mud_bricks)
+* Sandstone (sb_core:sandstone)
+  * Desert Sandstone (sb_core:sandstone_desert)
+* Sandstone Bricks (sb_core:sandstone_bricks)
+  * Desert Sandstone Bricks (sb_core:sandstone_bricks_desert)
+* Smooth Sandstone (sb_core:sandstone_smooth)
+  * Smooth Desert Sandstone (sb_core:sandstone_smooth_desert)
 
 ### Minerals
 * Block of Aereus (minerals:aereus_block)
@@ -77,7 +81,7 @@ Welcome to the tavin wiki!
 * Strandflower Cloth
 * Carpet
 * Glass
-  * Glass Pane
+* Glass Pane
 
 ### Lighting
 * Candle
@@ -86,7 +90,7 @@ Welcome to the tavin wiki!
 
 ## Natural
 ### Soil
-* Clay
+* Clay (sb_core:clay)
 * Dirt (sb_core:dirt)
   * Dirt Path
   * Forest Grass Block (sb_core:dirt_grass_forest)
@@ -99,15 +103,15 @@ Welcome to the tavin wiki!
 * Dry Dirt (sb_core:dirt_dry)
 * Scorched Dirt (sb_core:dirt_scorched)
 * Gravel (sb_core:gravel)
-* Mud
+* Mud (sb_core:mud)
 * Sand (sb_core:sand)
   * Quicksand
 * Desert Sand (sb_core:sand_desert)
 
 ### Decorative rock
 * Bedrock
-* Obsidian
-* Obsidian Bricks
+* Obsidian (sb_core:obsidian)
+* Obsidian Bricks (sb_core:obsidian_bricks)
 
 ### Ore/Mineral
 * Ore
@@ -228,6 +232,12 @@ Welcome to the tavin wiki!
 ## Equipment
 ### Tools/Weapons
 * Axe
+  * Wooden Axe
+  * Stone Axe
+  * Aereus Axe
+  * Ferrum Axe
+  * Aurem Axe
+  * Wolfram Axe
 * Bow
 * Fishing Rod
 * Grenade
@@ -244,10 +254,28 @@ Welcome to the tavin wiki!
 * Hoe
 * Keycard
 * Pickaxe
+  * Wooden Pickaxe (sb_tools:pick_wood)
+  * Stone Pickaxe (sb_tools:pick_stone)
+  * Aereus Pickaxe (sb_tools:pick_aereus)
+  * Ferrum Pickaxe (sb_tools:pick_ferrum)
+  * Aurem Pickaxe (sb_tools:pick_aurem)
+  * Wolfram Pickaxe (sb_tools:pick_wolfram)
 * Shears
 * Shovel
+  * Wooden Shovel
+  * Stone Shovel
+  * Aereus Shovel
+  * Ferrum Shovel
+  * Aurem Shovel
+  * Wolfram Shovel
 * Sparker
 * Sword
+  * Wooden Sword
+  * Stone Sword
+  * Aereus Sword
+  * Ferrum Sword
+  * Aurem Sword
+  * Wolfram Sword
 
 ### Ammunition
 * Arrow
@@ -363,8 +391,8 @@ Welcome to the tavin wiki!
 * Aurum Ingot (minerals:aurem_ingot)
 * Aurum Nugget (minerals:aurem_nugget)
 * Book
-* Brick
-* Charcoal
+* Brick (sb_core:brick)
+* Charcoal (sb_core:charcoal)
 * Cuprum Ingot (minerals:cuprum_ingot)
 * Ferrum Ingot (minerals:ferrum_ingot)
 * Ferrum Nugget (minerals:ferrum_nugget)
