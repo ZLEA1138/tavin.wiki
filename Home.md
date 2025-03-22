@@ -32,8 +32,8 @@ Welcome to the tavin wiki!
 * Cobblestone (sb_core:cobble)
   * Mossy Cobblestone (sb_core:cobble_mossy)
 * Smooth Stone (sb_core:stone_smooth)
-* Stone Bricks (sb_core:stone_brick)
-  * Mossy Stone Bricks (sb_core:stone_brick_mossy)
+* Stone Bricks (sb_core:stone_bricks)
+  * Mossy Stone Bricks (sb_core:stone_bricks_mossy)
 
 ### From Tavin
 * Bricks (sb_core:bricks)
@@ -232,12 +232,12 @@ Welcome to the tavin wiki!
 ## Equipment
 ### Tools/Weapons
 * Axe
-  * Wooden Axe
-  * Stone Axe
-  * Aereus Axe
-  * Ferrum Axe
-  * Aurem Axe
-  * Wolfram Axe
+  * Wooden Axe (sb_tools:axe_wood)
+  * Stone Axe (sb_tools:axe_stone)
+  * Aereus Axe (sb_tools:axe_aereus)
+  * Ferrum Axe (sb_tools:axe_ferrum)
+  * Aurem Axe (sb_tools:axe_aurem)
+  * Wolfram Axe (sb_tools:axe_wolfram)
 * Bow
 * Fishing Rod
 * Grenade
