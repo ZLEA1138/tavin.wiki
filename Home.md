@@ -4,36 +4,36 @@ Welcome to the tavin wiki!
 ## Structural
 ### Wood/Related
 * Logs
-  * Marshtree Log
-  * Oki Log
-  * Palm Log
-  * Pine Log
-  * Sana Log
+  * Marshtree Log (sb_core:log_marshtree)
+  * Oki Log (sb_core:log_oki)
+  * Sana Log (sb_core:log_sana)
   * Scorched Log
+  * Suntree Log (sb_core:log_suntree)
+  * Taeda Log (sb_core:log_taeda)
   * Wungu Log (sb_core:log_wungu)
 * Stripped Logs
   * Stripped Marshtree Log
   * Stripped Oki Log
-  * Stripped Palm Log
-  * Stripped Pine Log
   * Stripped Sana Log
   * Stripped Scorched Log
+  * Stripped Suntree Log
+  * Stripped Taeda Log
   * Stripped Wungu Log
 * Planks
-  * Marshtree Planks
-  * Oki Planks
-  * Palm Planks
-  * Pine Planks
-  * Sana Planks
+  * Marshtree Planks (sb_core:planks_marshtree)
+  * Oki Planks (sb_core:planks_oki)
+  * Sana Planks (sb_core:planks_sana)
+  * Suntree Planks (sb_core:planks_suntree)
+  * Taeda Planks (sb_core:planks_taeda)
   * Wungu Planks (sb_core:planks_wungu)
 
 ### Stone-based
 * Stone (sb_core:stone)
-* Cobblestone
-  * Mossy Cobblestone
-* Smooth Stone
-* Stone Bricks
-  * Mossy Stone Bricks
+* Cobblestone (sb_core:cobble)
+  * Mossy Cobblestone (sb_core:cobble_mossy)
+* Smooth Stone (sb_core:stone_smooth)
+* Stone Bricks (sb_core:stone_brick)
+  * Mossy Stone Bricks (sb_core:stone_brick_mossy)
 
 ### From Tavin
 * Bricks
@@ -43,14 +43,14 @@ Welcome to the tavin wiki!
 * Desert Sandstone
 
 ### Minerals
-* Block of Aereus
-* Block of Aurum
-* Block of Coal
-* Block of Cuprum
-* Block of Ferrum
-* Block of Stannum
-* Block of Uran
-* Block of Wolfram
+* Block of Aereus (minerals:aereus_block)
+* Block of Aurum (minerals:aurem_block)
+* Block of Coal (minerals:coal_block)
+* Block of Cuprum (minerals:cuprum_block)
+* Block of Ferrum (minerals:ferrum_block)
+* Block of Stannum (minerals:stannum_block)
+* Block of Uran (minerals:uran_block)
+* Block of Wolfram (minerals:wolfram_block)
 
 ## Ornamental
 ### Decorative
@@ -196,8 +196,6 @@ Welcome to the tavin wiki!
   * Wooden Ladder
 
 ### Technical/Mechanical
-* Button
-* Delayer
 * Doors
   * Ferrum Door
   * Wooden Door
@@ -215,31 +213,9 @@ Welcome to the tavin wiki!
   * Sana Fence Gate
   * Wungu Fence Gate
 * Hopper
-* Lever
-* Logic Gates
-  * NOT Gate
-  * AND Gate
-  * NAND Gate
-  * OR Gate
-  * NOR Gate
-  * XOR Gate
-* Note Block
-* Observer
-* Piston
-  * Sticky Piston
-* Pressure Plate
 * Rail
   * Brake Rail
   * Powered Rail
-* Solar Panel
-* Uran Reactor
-* Water Turbine
-* Wire
-  * Insulated Wire
-  * Insulated Wire T-Junction
-  * Insulated Wire Crossing
-  * Insulated Wire Corner
-  * Vertical Wire
 
 ## Creative or commands only
 ### Creative only
@@ -363,7 +339,7 @@ Welcome to the tavin wiki!
 * Bellus Hide
 * Bone
 * Clay Lump (sb_core:clay_lump)
-* Coal
+* Coal (minerals:coal)
 * Eggs
   * Pullum Egg
 * Feather
@@ -371,11 +347,11 @@ Welcome to the tavin wiki!
 * Honeycomb
 * Leather
 * Raw Aurum (minerals:aurem_raw)
-* Raw Cuprum
-* Raw Ferrum
-* Raw Stannum
-* Raw Uran
-* Raw Wolfram
+* Raw Cuprum (minerals:cuprum_raw)
+* Raw Ferrum (minerals:ferrum_raw)
+* Raw Stannum (minerals:stannum_raw)
+* Raw Uran (minerals:uran_raw)
+* Raw Wolfram (minerals:wolfram_raw)
 * Spicecorn
 * Stick (sb_core:stick)
 * Strandflower
@@ -383,21 +359,21 @@ Welcome to the tavin wiki!
 * Wheat
 
 ### Processed
-* Aereus Ingot
+* Aereus Ingot (minerals:aereus_ingot)
 * Aurum Ingot (minerals:aurem_ingot)
 * Aurum Nugget (minerals:aurem_nugget)
 * Book
 * Brick
 * Charcoal
-* Cuprum Ingot
-* Ferrum Ingot
-* Ferrum Nugget
+* Cuprum Ingot (minerals:cuprum_ingot)
+* Ferrum Ingot (minerals:ferrum_ingot)
+* Ferrum Nugget (minerals:ferrum_nugget)
 * Glue
 * Paper
-* Stannum Ingot
+* Stannum Ingot (minerals:stannum_ingot)
 * Sugar
-* Uran Ingot
-* Wolfram Ingot
+* Uran Ingot (minerals:uran_ingot)
+* Wolfram Ingot (minerals:wolfram_ingot)
 
 ### Dyes
 * White Dye
