@@ -86,7 +86,7 @@ Welcome to the tavin wiki!
 ### Lighting
 * Candle
 * Lantern
-* Torch
+* Torch (sb_torch:torch)
 
 ## Natural
 ### Soil
@@ -128,6 +128,13 @@ Welcome to the tavin wiki!
 * Firemelon
 * Grass
 * Groundroots
+* Leaves
+  * Marshtree Leaves (sb_core:leaves_marshtree)
+  * Oki Leaves (sb_core:leaves_oki)
+  * Sana Leaves (sb_core:leaves_sana)
+  * Suntree Leaves (sb_core:leaves_suntree)
+  * Taeda Needles (sb_core:leaves_taeda)
+  * Wungu Leaves (sb_core:leaves_wungu)
 * Pring Shoot
 * Reeds
 * Ricebeans
