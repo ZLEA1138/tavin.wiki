@@ -109,7 +109,7 @@ Welcome to the tavin wiki!
 * Desert Sand (sb_core:sand_desert)
 
 ### Decorative rock
-* Bedrock
+* Bedrock (sb_core:bedrock)
 * Obsidian (sb_core:obsidian)
 * Obsidian Bricks (sb_core:obsidian_bricks)
 
