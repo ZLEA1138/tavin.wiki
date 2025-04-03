@@ -47,14 +47,14 @@ Welcome to the tavin wiki!
   * Smooth Desert Sandstone (sb_core:sandstone_smooth_desert)
 
 ### Minerals
-* Block of Aereus (minerals:aereus_block)
-* Block of Aurum (minerals:aurem_block)
-* Block of Coal (minerals:coal_block)
-* Block of Cuprum (minerals:cuprum_block)
-* Block of Ferrum (minerals:ferrum_block)
-* Block of Stannum (minerals:stannum_block)
-* Block of Uran (minerals:uran_block)
-* Block of Wolfram (minerals:wolfram_block)
+* Block of Aereus (sb_minerals:aereus_block)
+* Block of Aurum (sb_minerals:aurem_block)
+* Block of Coal (sb_minerals:coal_block)
+* Block of Cuprum (sb_minerals:cuprum_block)
+* Block of Ferrum (sb_minerals:ferrum_block)
+* Block of Stannum (sb_minerals:stannum_block)
+* Block of Uran (sb_minerals:uran_block)
+* Block of Wolfram (sb_minerals:wolfram_block)
 
 ## Ornamental
 ### Decorative
@@ -115,14 +115,14 @@ Welcome to the tavin wiki!
 
 ### Ore/Mineral
 * Ore
-  * Adamas Ore (minerals:stone_ore_adamas)
-  * Aurum Ore (minerals:stone_ore_aurem)
-  * Coal Ore (minerals:stone_ore_coal)
-  * Cuprum Ore (minerals:stone_ore_cuprum)
-  * Ferrum Ore (minerals:stone_ore_ferrum)
-  * Stannum Ore (minerals:stone_ore_stannum)
-  * Uran Ore (minerals:stone_ore_uran)
-  * Wolfram Ore (minerals:stone_ore_wolfram)
+  * Adamas Ore (sb_minerals:stone_ore_adamas)
+  * Aurum Ore (sb_minerals:stone_ore_aurem)
+  * Coal Ore (sb_minerals:stone_ore_coal)
+  * Cuprum Ore (sb_minerals:stone_ore_cuprum)
+  * Ferrum Ore (sb_minerals:stone_ore_ferrum)
+  * Stannum Ore (sb_minerals:stone_ore_stannum)
+  * Uran Ore (sb_minerals:stone_ore_uran)
+  * Wolfram Ore (sb_minerals:stone_ore_wolfram)
 
 ### Plant
 * Firemelon
@@ -366,27 +366,27 @@ Welcome to the tavin wiki!
 
 ### Raw materials
 * Adamas Crystals
-  * Blue Adamas Crystal (minerals:adamas_crystal_blue)
-  * Green Adamas Crystal (minerals:adamas_crystal_green)
-  * Purple Adamas Crystal (minerals:adamas_crystal_purple)
-  * Red Adamas Crystal (minerals:adamas_crystal_red)
-  * Yellow Adamas Crystal (minerals:adamas_crystal_yellow)
+  * Blue Adamas Crystal (sb_minerals:adamas_crystal_blue)
+  * Green Adamas Crystal (sb_minerals:adamas_crystal_green)
+  * Purple Adamas Crystal (sb_minerals:adamas_crystal_purple)
+  * Red Adamas Crystal (sb_minerals:adamas_crystal_red)
+  * Yellow Adamas Crystal (sb_minerals:adamas_crystal_yellow)
 * Bellus Hide
 * Bone
 * Clay Lump (sb_core:clay_lump)
-* Coal (minerals:coal)
+* Coal (sb_minerals:coal)
 * Eggs
   * Pullum Egg
 * Feather
 * Flint (sb_core:flint)
 * Honeycomb
 * Leather
-* Raw Aurum (minerals:aurem_raw)
-* Raw Cuprum (minerals:cuprum_raw)
-* Raw Ferrum (minerals:ferrum_raw)
-* Raw Stannum (minerals:stannum_raw)
-* Raw Uran (minerals:uran_raw)
-* Raw Wolfram (minerals:wolfram_raw)
+* Raw Aurum (sb_minerals:aurem_raw)
+* Raw Cuprum (sb_minerals:cuprum_raw)
+* Raw Ferrum (sb_minerals:ferrum_raw)
+* Raw Stannum (sb_minerals:stannum_raw)
+* Raw Uran (sb_minerals:uran_raw)
+* Raw Wolfram (sb_minerals:wolfram_raw)
 * Spicecorn
 * Stick (sb_core:stick)
 * Strandflower
@@ -394,21 +394,21 @@ Welcome to the tavin wiki!
 * Wheat
 
 ### Processed
-* Aereus Ingot (minerals:aereus_ingot)
-* Aurum Ingot (minerals:aurem_ingot)
-* Aurum Nugget (minerals:aurem_nugget)
+* Aereus Ingot (sb_minerals:aereus_ingot)
+* Aurum Ingot (sb_minerals:aurem_ingot)
+* Aurum Nugget (sb_minerals:aurem_nugget)
 * Book
 * Brick (sb_core:brick)
-* Charcoal (sb_core:charcoal)
-* Cuprum Ingot (minerals:cuprum_ingot)
-* Ferrum Ingot (minerals:ferrum_ingot)
-* Ferrum Nugget (minerals:ferrum_nugget)
+* Charcoal (sb_minerals:charcoal)
+* Cuprum Ingot (sb_minerals:cuprum_ingot)
+* Ferrum Ingot (sb_minerals:ferrum_ingot)
+* Ferrum Nugget (sb_minerals:ferrum_nugget)
 * Glue
 * Paper
-* Stannum Ingot (minerals:stannum_ingot)
+* Stannum Ingot (sb_minerals:stannum_ingot)
 * Sugar
-* Uran Ingot (minerals:uran_ingot)
-* Wolfram Ingot (minerals:wolfram_ingot)
+* Uran Ingot (sb_minerals:uran_ingot)
+* Wolfram Ingot (sb_minerals:wolfram_ingot)
 
 ### Dyes
 * White Dye
