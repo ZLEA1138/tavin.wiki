@@ -347,7 +347,7 @@ Welcome to the tavin wiki!
 * Groundroot
 * Ruberberries
 * Spicecorn
-* Wungu Fruit
+* Wungu Fruit (sb_core:wungu_fruit)
 
 ### Raw meat
 
