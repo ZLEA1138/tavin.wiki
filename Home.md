@@ -12,13 +12,12 @@ Welcome to the tavin wiki!
   * Taeda Log (sb_core:log_taeda)
   * Wungu Log (sb_core:log_wungu)
 * Stripped Logs
-  * Stripped Marshtree Log
-  * Stripped Oki Log
-  * Stripped Sana Log
-  * Stripped Scorched Log
-  * Stripped Suntree Log
-  * Stripped Taeda Log
-  * Stripped Wungu Log
+  * Stripped Marshtree Log (sb_core:stripped_log_marshtree)
+  * Stripped Oki Log (sb_core:stripped_log_oki)
+  * Stripped Sana Log (sb_core:stripped_log_sana)
+  * Stripped Suntree Log (sb_core:stripped_log_suntree)
+  * Stripped Taeda Log (sb_core:stripped_log_taeda)
+  * Stripped Wungu Log (sb_core:stripped_log_wungu)
 * Planks
   * Marshtree Planks (sb_core:planks_marshtree)
   * Oki Planks (sb_core:planks_oki)
