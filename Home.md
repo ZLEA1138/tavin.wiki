@@ -7,7 +7,7 @@ Welcome to the tavin wiki!
   * Marshtree Log (sb_core:log_marshtree)
   * Oki Log (sb_core:log_oki)
   * Sana Log (sb_core:log_sana)
-  * Scorched Log
+  * Scorched Log (sb_core:log_scorched)
   * Suntree Log (sb_core:log_suntree)
   * Taeda Log (sb_core:log_taeda)
   * Wungu Log (sb_core:log_wungu)
