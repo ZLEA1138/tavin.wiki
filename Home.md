@@ -473,11 +473,12 @@ Welcome to the tavin wiki!
 * Tundra (tundra, tundra_highland, tundra_beach, tundra_ocean)
 
 ### Cold
-* Pine Forest (pine_forest, pine_forest_shore, pine_forest_ocean)
+* Taeda Forest (taeda_forest, taeda_forest_shore, taeda_forest_ocean)
 
 ### Temperate/Lush
 * Forest (forest, forest_dunes, forest_ocean)
 * Fungusland (fungusland, fungusland_ocean)
+* Oki Forest (oki_forest, oki_forest_dunes, oki_forest_ocean)
 * Plains (plains, plains_dunes, plains_ocean)
 * Prairie (prairie, prairie_ocean)
 * Swamp (swamp, swamp_shore, swamp_ocean)
