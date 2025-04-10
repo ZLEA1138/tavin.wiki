@@ -470,22 +470,22 @@ Welcome to the tavin wiki!
 * Beach
 
 ### Snowy
-* Tundra
+* Tundra (tundra, tundra_highland, tundra_beach, tundra_ocean)
 
 ### Cold
-* Pine Forest
+* Pine Forest (pine_forest, pine_forest_shore, pine_forest_ocean)
 
 ### Temperate/Lush
-* Forest
-* Fungusland
-* Plains
-* Prairie
-* Swamp
+* Forest (forest, forest_dunes, forest_ocean)
+* Fungusland (fungusland, fungusland_ocean)
+* Plains (plains, plains_dunes, plains_ocean)
+* Prairie (prairie, prairie_ocean)
+* Swamp (swamp, swamp_shore, swamp_ocean)
 
 ### Dry/Warm
-* Desert
-* Savanna
-* Scorched Wastes
+* Desert (desert, desert_ocean)
+* Savanna (savanna, savanna_shore, savanna_ocean)
+* Scorched Wastes (scorched_wastes, scorched_wastes_shore, scorched_wastes_ocean)
 
 ### Aquatic
 * Ocean
