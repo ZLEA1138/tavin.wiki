@@ -62,12 +62,12 @@ Welcome to the tavin wiki!
 ### Partial blocks
 * Chain
 * Fences
-  * Marshtree Fence
-  * Oki Fence
-  * Palm Fence
-  * Pine Fence
-  * Sana Fence
-  * Wungu Fence
+  * Marshtree Fence (sb_core:fence_marshtree)
+  * Oki Fence (sb_core:fence_oki)
+  * Sana Fence (sb_core:fence_sana)
+  * Suntree Fence (sb_core:fence_suntree)
+  * Taeda Fence (sb_core:fence_taeda)
+  * Wungu Fence (sb_core:fence_wungu)
 * Iron Bars
 * Rope
 * Walls
@@ -216,12 +216,12 @@ Welcome to the tavin wiki!
     * Sana Door
     * Wungu Door
 * Fence Gates
-  * Marshtree Fence Gate
-  * Oki Fence Gate
-  * Palm Fence Gate
-  * Pine Fence Gate
-  * Sana Fence Gate
-  * Wungu Fence Gate
+  * Marshtree Fence Gate (sb_core:gate_marshtree)
+  * Oki Fence Gate (sb_core:gate_oki)
+  * Sana Fence Gate (sb_core:gate_sana)
+  * Suntree Fence Gate (sb_core:gate_suntree)
+  * Taeda Fence Gate (sb_core:gate_taeda)
+  * Wungu Fence Gate (sb_core:gate_wood)
 * Hopper
 * Rail
   * Brake Rail
