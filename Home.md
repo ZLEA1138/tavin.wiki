@@ -207,14 +207,14 @@ Welcome to the tavin wiki!
 
 ### Technical/Mechanical
 * Doors
-  * Ferrum Door
+  * Ferrum Door (sb_doors:door_ferrum)
   * Wooden Door
-    * Marshtree Door
-    * Oki Door
-    * Palm Door
-    * Pine Door
-    * Sana Door
-    * Wungu Door
+    * Marshtree Door (sb_doors:door_wood_marshtree)
+    * Oki Door (sb_doors:door_wood_oki)
+    * Sana Door (sb_doors:door_wood_sana)
+    * Suntree Door (sb_doors:door_wood_suntree)
+    * Taeda Door (sb_doors:door_wood_taeda)
+    * Wungu Door (sb_doors:door_wood_wungu)
 * Fence Gates
   * Marshtree Fence Gate (sb_core:gate_marshtree)
   * Oki Fence Gate (sb_core:gate_oki)
@@ -226,6 +226,15 @@ Welcome to the tavin wiki!
 * Rail
   * Brake Rail
   * Powered Rail
+* Trapdoors
+  * Ferrum Trapdoor (sb_doors:trapdoor_ferrum)
+  * Wooden Trapdoor
+    * Marshtree Trapdoor (sb_doors:trapdoor_wood_marshtree)
+    * Oki Trapdoor (sb_doors:trapdoor_wood_oki)
+    * Sana Trapdoor (sb_doors:trapdoor_wood_sana)
+    * Suntree Trapdoor (sb_doors:trapdoor_wood_suntree)
+    * Taeda Trapdoor (sb_doors:trapdoor_wood_taeda)
+    * Wungu Trapdoor (sb_doors:trapdoor_wood_wungu)
 
 ## Creative or commands only
 ### Creative only
