@@ -60,7 +60,7 @@ Welcome to the tavin wiki!
 * Bookshelf (sb_shelves:bookshelf)
 
 ### Partial blocks
-* Chain
+* Chain (sb_core:chain_ferrum)
 * Fences
   * Marshtree Fence (sb_core:fence_marshtree)
   * Oki Fence (sb_core:fence_oki)
