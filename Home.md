@@ -57,7 +57,7 @@ Welcome to the tavin wiki!
 
 ## Ornamental
 ### Decorative
-* Bookshelf
+* Bookshelf (sb_shelves:bookshelf)
 
 ### Partial blocks
 * Chain
