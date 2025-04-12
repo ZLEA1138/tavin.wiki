@@ -69,11 +69,17 @@ Welcome to the tavin wiki!
   * Taeda Fence (sb_core:fence_taeda)
   * Wungu Fence (sb_core:fence_wungu)
 * Ferrum Bars (sb_core:bars_ferrum)
-* Rope
 * Walls
-  * Stone Wall
-  * Sandstone Wall
-  * Desert Sandstone Wall
+  * Brick Wall (sb_core:wall_brick)
+  * Cobblestone Wall (sb_core:wall_cobble)
+  * Mossy Cobblestone Wall (sb_core:wall_cobble_mossy)
+  * Mud Brick Wall (sb_core:wall_mud_brick)
+  * Stone Brick Wall (sb_core:wall_stone_brick)
+  * Mossy Stone Brick Wall (sb_core:wall_stone_brick_mossy)
+  * Sandstone Wall (sb_core:wall_sandstone)
+  * Desert Sandstone Wall (sb_core:wall_sandstone_desert)
+  * Sandstone Brick Wall (sb_core:wall_sandstone_bricks)
+  * Desert Sandstone Brick Wall (sb_core:wall_sandstone_bricks_desert)
 
 ### Dyeable/Dyed
 * Wool Cloth
@@ -139,12 +145,12 @@ Welcome to the tavin wiki!
 * Ricebeans
 * Ruberberry Bush
 * Saplings
-  * Marshtree Sapling
-  * Oki Sapling
-  * Palm Sapling
-  * Pine Sapling
-  * Sana Sapling
-  * Wungu Sapling
+  * Marshtree Sapling (sb_core:sapling_marshtree)
+  * Oki Sapling (sb_core:sapling_oki)
+  * Sana Sapling (sb_core:sapling_sana)
+  * Suntree Sapling (sb_core:sapling_suntree)
+  * Taeda Sapling (sb_core:sapling_taeda)
+  * Wungu Sapling (sb_core:sapling_wungu)
 * Seagrass
 * Spicecorn
 * Strandflowers
