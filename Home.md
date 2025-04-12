@@ -68,7 +68,7 @@ Welcome to the tavin wiki!
   * Suntree Fence (sb_core:fence_suntree)
   * Taeda Fence (sb_core:fence_taeda)
   * Wungu Fence (sb_core:fence_wungu)
-* Iron Bars
+* Ferrum Bars (sb_core:bars_ferrum)
 * Rope
 * Walls
   * Stone Wall
