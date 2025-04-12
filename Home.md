@@ -131,8 +131,8 @@ Welcome to the tavin wiki!
 
 ### Plant
 * Firemelon
-* Grass
-* Groundroots
+* Grass (sb_core:grass_1, sb_core:grass_2, sb_core:grass_3, sb_core:grass_4, sb_core:grass_5)
+* Groundroot
 * Leaves
   * Marshtree Leaves (sb_core:leaves_marshtree)
   * Oki Leaves (sb_core:leaves_oki)
@@ -151,10 +151,10 @@ Welcome to the tavin wiki!
   * Suntree Sapling (sb_core:sapling_suntree)
   * Taeda Sapling (sb_core:sapling_taeda)
   * Wungu Sapling (sb_core:sapling_wungu)
-* Seagrass
+* Seagrass (sb_core:seagrass_1, sb_core:seagrass_2, sb_core:seagrass_3)
 * Spicecorn
-* Strandflowers
-* Vines
+* Strandflower
+* Vine
 * Wheat
   * Hay Bale
 
@@ -178,10 +178,10 @@ Welcome to the tavin wiki!
 * Fossil Block
 
 ### Fluid/Related
-* Ice
+* Ice (sb_core:ice)
 * Lava
-* Snow
-  * Slow Block
+* Snow (sb_core:snow)
+  * Slow Block (sb_core:snow_block)
 * Water (sb_core:water_source, sb_core:water_flowing)
 
 ### Non-physical
