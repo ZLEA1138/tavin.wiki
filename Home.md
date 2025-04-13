@@ -133,7 +133,7 @@ Welcome to the tavin wiki!
 * Firemelon (sb_farming:firemelon_8)
   * Firemelon Crop (sb_farming:firemelon_1, sb_farming:firemelon_2, sb_farming:firemelon_3, sb_farming:firemelon_4, sb_farming:firemelon_5, sb_farming:firemelon_6, sb_farming:firemelon_7)
 * Grass (sb_core:grass_1, sb_core:grass_2, sb_core:grass_3, sb_core:grass_4, sb_core:grass_5)
-* Groundroot Crop
+* Groundroot Crop (sb_farming:groundroot_1, sb_farming:groundroot_2, sb_farming:groundroot_3, sb_farming:groundroot_4)
 * Leaves
   * Marshtree Leaves (sb_core:leaves_marshtree)
   * Oki Leaves (sb_core:leaves_oki)
@@ -359,7 +359,7 @@ Welcome to the tavin wiki!
 ## Food
 ### Natural
 * Firemelon Slice (sb_farming:firemelon_slice)
-* Groundroot
+* Groundroot (sb_farming:groundroot)
 * Ruberberries
 * Spicecorn
 * Wungu Fruit (sb_core:wungu_fruit)
