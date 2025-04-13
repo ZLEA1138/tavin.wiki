@@ -155,7 +155,7 @@ Welcome to the tavin wiki!
 * Spicecorn
 * Strandflower
 * Vine
-* Wheat
+* Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
   * Hay Bale
 
 ### Flower
@@ -376,7 +376,7 @@ Welcome to the tavin wiki!
 * Firemelon Seeds
 * Ricebean Seeds
 * Strandflower Seeds
-* Wheat Seeds
+* Wheat Seeds (sb_farming:seed_wheat)
 
 ### Raw materials
 * Adamas Crystals
@@ -405,7 +405,7 @@ Welcome to the tavin wiki!
 * Stick (sb_core:stick)
 * Strandflower
 * String
-* Wheat
+* Wheat (sb_farming:wheat)
 
 ### Processed
 * Aereus Ingot (sb_minerals:aereus_ingot)
