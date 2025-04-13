@@ -143,7 +143,7 @@ Welcome to the tavin wiki!
   * Wungu Leaves (sb_core:leaves_wungu)
 * Pring Shoot Crop (sb_farming:pringshoot_1, sb_farming:pringshoot_2, sb_farming:pringshoot_3, sb_farming:pringshoot_4, sb_farming:pringshoot_5, sb_farming:pringshoot_6, sb_farming:pringshoot_7, sb_farming:pringshoot_8)
 * Reeds
-* Ricebean Crop
+* Ricebean Crop (sb_farming:ricebean_1, sb_farming:ricebean_2, sb_farming:ricebean_3, sb_farming:ricebean_4, sb_farming:ricebean_5, sb_farming:ricebean_6, sb_farming:ricebean_7, sb_farming:ricebean_8)
 * Ruberberry Bush
 * Saplings
   * Marshtree Sapling (sb_core:sapling_marshtree)
@@ -375,7 +375,7 @@ Welcome to the tavin wiki!
 
 ## Ingredients
 ### Seeds
-* Ricebean Seeds
+* Ricebean Seeds (sb_farming:seed_ricebean)
 * Strandflower Seeds
 * Wheat Seeds (sb_farming:seed_wheat)
 
@@ -402,6 +402,7 @@ Welcome to the tavin wiki!
 * Raw Stannum (sb_minerals:stannum_raw)
 * Raw Uran (sb_minerals:uran_raw)
 * Raw Wolfram (sb_minerals:wolfram_raw)
+* Ricebeans (sb_farming:ricebeans)
 * Spicecorn
 * Stick (sb_core:stick)
 * Strandflower
