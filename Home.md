@@ -130,9 +130,10 @@ Welcome to the tavin wiki!
   * Wolfram Ore (sb_minerals:stone_ore_wolfram)
 
 ### Plant
-* Firemelon
+* Firemelon (sb_farming:firemelon_8)
+  * Firemelon Crop (sb_farming:firemelon_1, sb_farming:firemelon_2, sb_farming:firemelon_3, sb_farming:firemelon_4, sb_farming:firemelon_5, sb_farming:firemelon_6, sb_farming:firemelon_7)
 * Grass (sb_core:grass_1, sb_core:grass_2, sb_core:grass_3, sb_core:grass_4, sb_core:grass_5)
-* Groundroot
+* Groundroot Crop
 * Leaves
   * Marshtree Leaves (sb_core:leaves_marshtree)
   * Oki Leaves (sb_core:leaves_oki)
@@ -140,9 +141,9 @@ Welcome to the tavin wiki!
   * Suntree Leaves (sb_core:leaves_suntree)
   * Taeda Needles (sb_core:leaves_taeda)
   * Wungu Leaves (sb_core:leaves_wungu)
-* Pring Shoot
+* Pring Shoot Crop
 * Reeds
-* Ricebeans
+* Ricebean Crop
 * Ruberberry Bush
 * Saplings
   * Marshtree Sapling (sb_core:sapling_marshtree)
@@ -152,8 +153,8 @@ Welcome to the tavin wiki!
   * Taeda Sapling (sb_core:sapling_taeda)
   * Wungu Sapling (sb_core:sapling_wungu)
 * Seagrass (sb_core:seagrass_1, sb_core:seagrass_2, sb_core:seagrass_3)
-* Spicecorn
-* Strandflower
+* Spicecorn Crop
+* Strandflower Crop
 * Vine
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
   * Hay Bale
@@ -357,7 +358,7 @@ Welcome to the tavin wiki!
 
 ## Food
 ### Natural
-* Firemelon Slice
+* Firemelon Slice (sb_farming:firemelon_slice)
 * Groundroot
 * Ruberberries
 * Spicecorn
@@ -373,7 +374,6 @@ Welcome to the tavin wiki!
 
 ## Ingredients
 ### Seeds
-* Firemelon Seeds
 * Ricebean Seeds
 * Strandflower Seeds
 * Wheat Seeds (sb_farming:seed_wheat)
