@@ -141,7 +141,7 @@ Welcome to the tavin wiki!
   * Suntree Leaves (sb_core:leaves_suntree)
   * Taeda Needles (sb_core:leaves_taeda)
   * Wungu Leaves (sb_core:leaves_wungu)
-* Pring Shoot Crop
+* Pring Shoot Crop (sb_farming:pringshoot_1, sb_farming:pringshoot_2, sb_farming:pringshoot_3, sb_farming:pringshoot_4, sb_farming:pringshoot_5, sb_farming:pringshoot_6, sb_farming:pringshoot_7, sb_farming:pringshoot_8)
 * Reeds
 * Ricebean Crop
 * Ruberberry Bush
@@ -360,6 +360,7 @@ Welcome to the tavin wiki!
 ### Natural
 * Firemelon Slice (sb_farming:firemelon_slice)
 * Groundroot (sb_farming:groundroot)
+* Pring Shoot (sb_farming:pringshoot)
 * Ruberberries
 * Spicecorn
 * Wungu Fruit (sb_core:wungu_fruit)
