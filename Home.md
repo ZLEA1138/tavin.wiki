@@ -60,7 +60,6 @@ Welcome to the tavin wiki!
 * Bookshelf (sb_shelves:bookshelf)
 
 ### Partial blocks
-* Chain (sb_core:chain_ferrum)
 * Fences
   * Marshtree Fence (sb_core:fence_marshtree)
   * Oki Fence (sb_core:fence_oki)
@@ -69,17 +68,18 @@ Welcome to the tavin wiki!
   * Taeda Fence (sb_core:fence_taeda)
   * Wungu Fence (sb_core:fence_wungu)
 * Ferrum Bars (sb_core:bars_ferrum)
+* Ferrum Chain (sb_core:chain_ferrum)
 * Walls
   * Brick Wall (sb_core:wall_brick)
   * Cobblestone Wall (sb_core:wall_cobble)
-  * Mossy Cobblestone Wall (sb_core:wall_cobble_mossy)
+    * Mossy Cobblestone Wall (sb_core:wall_cobble_mossy)
   * Mud Brick Wall (sb_core:wall_mud_brick)
-  * Stone Brick Wall (sb_core:wall_stone_brick)
-  * Mossy Stone Brick Wall (sb_core:wall_stone_brick_mossy)
   * Sandstone Wall (sb_core:wall_sandstone)
-  * Desert Sandstone Wall (sb_core:wall_sandstone_desert)
+    * Desert Sandstone Wall (sb_core:wall_sandstone_desert)
   * Sandstone Brick Wall (sb_core:wall_sandstone_bricks)
-  * Desert Sandstone Brick Wall (sb_core:wall_sandstone_bricks_desert)
+    * Desert Sandstone Brick Wall (sb_core:wall_sandstone_bricks_desert)
+  * Stone Brick Wall (sb_core:wall_stone_brick)
+    * Mossy Stone Brick Wall (sb_core:wall_stone_brick_mossy)
 
 ### Dyeable/Dyed
 * Wool Cloth
@@ -130,10 +130,10 @@ Welcome to the tavin wiki!
   * Wolfram Ore (sb_minerals:stone_ore_wolfram)
 
 ### Plant
+* Firemelon Crop (sb_farming:firemelon_1, sb_farming:firemelon_2, sb_farming:firemelon_3, sb_farming:firemelon_4, sb_farming:firemelon_5, sb_farming:firemelon_6, sb_farming:firemelon_7)
 * Firemelon (sb_farming:firemelon_8)
-  * Firemelon Crop (sb_farming:firemelon_1, sb_farming:firemelon_2, sb_farming:firemelon_3, sb_farming:firemelon_4, sb_farming:firemelon_5, sb_farming:firemelon_6, sb_farming:firemelon_7)
 * Grass (sb_core:grass_1, sb_core:grass_2, sb_core:grass_3, sb_core:grass_4, sb_core:grass_5)
-* Groundroot Crop (sb_farming:groundroot_1, sb_farming:groundroot_2, sb_farming:groundroot_3, sb_farming:groundroot_4)
+* Groundroot Crop (sb_farming:groundroot_1, sb_farming:groundroot_2, , sb_farming:groundroot_3, sb_farming:groundroot_4)
 * Leaves
   * Marshtree Leaves (sb_core:leaves_marshtree)
   * Oki Leaves (sb_core:leaves_oki)
@@ -153,9 +153,9 @@ Welcome to the tavin wiki!
   * Taeda Sapling (sb_core:sapling_taeda)
   * Wungu Sapling (sb_core:sapling_wungu)
 * Seagrass (sb_core:seagrass_1, sb_core:seagrass_2, sb_core:seagrass_3)
-* Spicecorn Crop
-* Strandflower Crop
-* Vine
+* Spicecorn
+* Strandflowers
+* Vines
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
   * Hay Bale
 
@@ -179,10 +179,10 @@ Welcome to the tavin wiki!
 * Fossil Block
 
 ### Fluid/Related
-* Ice (sb_core:ice)
+* Ice
 * Lava
-* Snow (sb_core:snow)
-  * Slow Block (sb_core:snow_block)
+* Snow
+  * Slow Block
 * Water (sb_core:water_source, sb_core:water_flowing)
 
 ### Non-physical
@@ -490,12 +490,11 @@ Welcome to the tavin wiki!
 * Tundra (tundra, tundra_highland, tundra_beach, tundra_ocean)
 
 ### Cold
-* Taeda Forest (taeda_forest, taeda_forest_shore, taeda_forest_ocean)
+* Pine Forest (pine_forest, pine_forest_shore, pine_forest_ocean)
 
 ### Temperate/Lush
 * Forest (forest, forest_dunes, forest_ocean)
 * Fungusland (fungusland, fungusland_ocean)
-* Oki Forest (oki_forest, oki_forest_dunes, oki_forest_ocean)
 * Plains (plains, plains_dunes, plains_ocean)
 * Prairie (prairie, prairie_ocean)
 * Swamp (swamp, swamp_shore, swamp_ocean)
@@ -503,7 +502,7 @@ Welcome to the tavin wiki!
 ### Dry/Warm
 * Desert (desert, desert_ocean)
 * Savanna (savanna, savanna_shore, savanna_ocean)
-* Scorched Wastes (scorched_wastes, scorched_wastes_shore, scorched_wastes_ocean)
+* Scorched Wastes
 
 ### Aquatic
 * Ocean
