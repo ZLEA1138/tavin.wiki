@@ -111,6 +111,8 @@ Welcome to the tavin wiki!
 * Mud (sb_core:mud)
 * Sand (sb_core:sand)
   * Quicksand
+* Soil (sb_farming:soil)
+  * Wet Soil (sb_farming:soil_wet)
 * Desert Sand (sb_core:sand_desert)
 
 ### Decorative rock
@@ -153,7 +155,7 @@ Welcome to the tavin wiki!
   * Taeda Sapling (sb_core:sapling_taeda)
   * Wungu Sapling (sb_core:sapling_wungu)
 * Seagrass (sb_core:seagrass_1, sb_core:seagrass_2, sb_core:seagrass_3)
-* Spicecorn
+* Spicecorn Crop (sb_farming:spicecorn_1, sb_farming:spicecorn_2, sb_farming:spicecorn_3, sb_farming:spicecorn_4, sb_farming:spicecorn_5, sb_farming:spicecorn_6, sb_farming:spicecorn_7, sb_farming:spicecorn_8)
 * Strandflowers
 * Vines
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
@@ -362,7 +364,7 @@ Welcome to the tavin wiki!
 * Groundroot (sb_farming:groundroot)
 * Pring Shoot (sb_farming:pringshoot)
 * Ruberberries
-* Spicecorn
+* Spicecorn (farming:spicecorn)
 * Wungu Fruit (sb_core:wungu_fruit)
 
 ### Raw meat
@@ -403,7 +405,6 @@ Welcome to the tavin wiki!
 * Raw Uran (sb_minerals:uran_raw)
 * Raw Wolfram (sb_minerals:wolfram_raw)
 * Ricebeans (sb_farming:ricebeans)
-* Spicecorn
 * Stick (sb_core:stick)
 * Strandflower
 * String
