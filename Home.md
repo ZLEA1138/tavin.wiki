@@ -156,7 +156,8 @@ Welcome to the tavin wiki!
   * Wungu Sapling (sb_core:sapling_wungu)
 * Seagrass (sb_core:seagrass_1, sb_core:seagrass_2, sb_core:seagrass_3)
 * Spicecorn Crop (sb_farming:spicecorn_1, sb_farming:spicecorn_2, sb_farming:spicecorn_3, sb_farming:spicecorn_4, sb_farming:spicecorn_5, sb_farming:spicecorn_6, sb_farming:spicecorn_7, sb_farming:spicecorn_8)
-* Strandflowers
+* Strandflower Crop (sb_farming:strandflower_1, sb_farming:strandflower_2, sb_farming:strandflower_3, sb_farming:strandflower_4, sb_farming:strandflower_5, sb_farming:strandflower_6, sb_farming:strandflower_7, sb_farming:strandflower_8)
+  * Wild Strandflower (sb_farming:strandflower_wild)
 * Vines
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
   * Hay Bale
@@ -378,7 +379,7 @@ Welcome to the tavin wiki!
 ## Ingredients
 ### Seeds
 * Ricebean Seeds (sb_farming:seed_ricebean)
-* Strandflower Seeds
+* Strandflower Seeds (sb_farming:seed_strandflower)
 * Wheat Seeds (sb_farming:seed_wheat)
 
 ### Raw materials
@@ -406,7 +407,7 @@ Welcome to the tavin wiki!
 * Raw Wolfram (sb_minerals:wolfram_raw)
 * Ricebeans (sb_farming:ricebeans)
 * Stick (sb_core:stick)
-* Strandflower
+* Strandflower (sb_farming:strandflower)
 * String
 * Wheat (sb_farming:wheat)
 
