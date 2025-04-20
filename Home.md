@@ -82,8 +82,7 @@ Welcome to the tavin wiki!
     * Mossy Stone Brick Wall (sb_core:wall_stone_brick_mossy)
 
 ### Dyeable/Dyed
-* BLOCKED Wool Cloth
-* Strandflower Cloth
+* Cloth
 * Carpet
 * Glass
 * Glass Pane
