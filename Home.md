@@ -144,7 +144,7 @@ Welcome to the tavin wiki!
   * Taeda Needles (sb_core:leaves_taeda)
   * Wungu Leaves (sb_core:leaves_wungu)
 * Pring Shoot Crop (sb_farming:pringshoot_1, sb_farming:pringshoot_2, sb_farming:pringshoot_3, sb_farming:pringshoot_4, sb_farming:pringshoot_5, sb_farming:pringshoot_6, sb_farming:pringshoot_7, sb_farming:pringshoot_8)
-* Reeds
+* Reeds (sb_core:reeds)
 * Ricebean Crop (sb_farming:ricebean_1, sb_farming:ricebean_2, sb_farming:ricebean_3, sb_farming:ricebean_4, sb_farming:ricebean_5, sb_farming:ricebean_6, sb_farming:ricebean_7, sb_farming:ricebean_8)
 * Ruberberry Bush
 * Saplings
