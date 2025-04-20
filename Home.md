@@ -86,6 +86,7 @@ Welcome to the tavin wiki!
 * Carpet
 * Glass
 * Glass Pane
+* Wool
 
 ### Lighting
 * Candle
@@ -406,7 +407,7 @@ Welcome to the tavin wiki!
 * Ricebeans (sb_farming:ricebeans)
 * Stick (sb_core:stick)
 * Strandflower (sb_farming:strandflower)
-* String
+* String (sb_core:string)
 * Wheat (sb_farming:wheat)
 
 ### Processed
