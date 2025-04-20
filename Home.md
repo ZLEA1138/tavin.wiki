@@ -146,7 +146,7 @@ Welcome to the tavin wiki!
 * Pring Shoot Crop (sb_farming:pringshoot_1, sb_farming:pringshoot_2, sb_farming:pringshoot_3, sb_farming:pringshoot_4, sb_farming:pringshoot_5, sb_farming:pringshoot_6, sb_farming:pringshoot_7, sb_farming:pringshoot_8)
 * Reeds (sb_core:reeds)
 * Ricebean Crop (sb_farming:ricebean_1, sb_farming:ricebean_2, sb_farming:ricebean_3, sb_farming:ricebean_4, sb_farming:ricebean_5, sb_farming:ricebean_6, sb_farming:ricebean_7, sb_farming:ricebean_8)
-* Ruberberry Bush
+* Ruberberry Bush (sb_farming:ruberberry_bush_1, sb_farming:ruberberry_bush_2, sb_farming:ruberberry_bush_3, sb_farming:ruberberry_bush_4)
 * Saplings
   * Marshtree Sapling (sb_core:sapling_marshtree)
   * Oki Sapling (sb_core:sapling_oki)
@@ -363,7 +363,7 @@ Welcome to the tavin wiki!
 * Firemelon Slice (sb_farming:firemelon_slice)
 * Groundroot (sb_farming:groundroot)
 * Pring Shoot (sb_farming:pringshoot)
-* Ruberberries
+* Ruberberries (sb_farming:ruberberries)
 * Spicecorn (farming:spicecorn)
 * Wungu Fruit (sb_core:wungu_fruit)
 
