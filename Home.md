@@ -97,13 +97,15 @@ Welcome to the tavin wiki!
 ### Soil
 * Clay (sb_core:clay)
 * Dirt (sb_core:dirt)
-  * Dirt Path
+  * Dirt Path (sb_core:dirt_path)
   * Forest Grass Block (sb_core:dirt_grass_forest)
   * Mycelium Block (sb_core:dirt_mycelium)
   * Plains Grass Block (sb_core:dirt_grass_plains)
   * Prairie Grass Block (sb_core:dirt_grass_prairie)
   * Savanna Grass Block (sb_core:dirt_grass_savanna)
   * Snowy Grass Block (sb_core:dirt_grass_snow)
+  * Soil (sb_farming:soil)
+    * Wet Soil (sb_farming:soil_wet)
   * Swamp Grass Block (sb_core:dirt_grass_swamp)
 * Dry Dirt (sb_core:dirt_dry)
 * Scorched Dirt (sb_core:dirt_scorched)
@@ -111,8 +113,6 @@ Welcome to the tavin wiki!
 * Mud (sb_core:mud)
 * Sand (sb_core:sand)
   * Quicksand
-* Soil (sb_farming:soil)
-  * Wet Soil (sb_farming:soil_wet)
 * Desert Sand (sb_core:sand_desert)
 
 ### Decorative rock
