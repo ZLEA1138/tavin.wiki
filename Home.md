@@ -421,7 +421,7 @@ Welcome to the tavin wiki!
 * Ferrum Ingot (sb_minerals:ferrum_ingot)
 * Ferrum Nugget (sb_minerals:ferrum_nugget)
 * Glue
-* Paper
+* Paper (sb_core:paper)
 * Stannum Ingot (sb_minerals:stannum_ingot)
 * Sugar
 * Uran Ingot (sb_minerals:uran_ingot)
