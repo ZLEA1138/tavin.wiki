@@ -429,22 +429,22 @@ Welcome to the tavin wiki!
 * Wolfram Ingot (sb_minerals:wolfram_ingot)
 
 ### Dyes
-* White Dye
-* Light Gray Dye
-* Gray Dye
-* Black Dye
-* Brown Dye
-* Red Dye
-* Orange Dye
-* Yellow Dye
-* Light Green Dye
-* Green Dye
-* Cyan Dye
-* Light Blue Dye
-* Blue Dye
-* Purple Dye
-* Magenta Dye
-* Pink Dye
+* White Dye (sb_dye:white)
+* Light Gray Dye (sb_dye:light_grey)
+* Gray Dye (sb_dye:grey)
+* Black Dye (sb_dye:black)
+* Brown Dye (sb_dye:brown)
+* Red Dye (sb_dye:red)
+* Orange Dye (sb_dye:orange)
+* Yellow Dye (sb_dye:yellow)
+* Light Green Dye (sb_dye:light_green)
+* Green Dye (sb_dye:green)
+* Cyan Dye (sb_dye:cyan)
+* Light Blue Dye (sb_dye:light_blue)
+* Blue Dye (sb_dye:blue)
+* Purple Dye (sb_dye:purple)
+* Magenta Dye (sb_dye:magenta)
+* Pink Dye (sb_dye:pink)
 
 ## Creative or commands only
 ### Creative only
