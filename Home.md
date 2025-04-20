@@ -343,8 +343,8 @@ Welcome to the tavin wiki!
 
 ### Informational
 * Binoculars
-* Book
-  * Written Book
+* Book (sb_books:book)
+  * Written Book (sb_books:book_written)
 * Clock
 * Compass
 * GPS
@@ -414,7 +414,6 @@ Welcome to the tavin wiki!
 * Aereus Ingot (sb_minerals:aereus_ingot)
 * Aurum Ingot (sb_minerals:aurem_ingot)
 * Aurum Nugget (sb_minerals:aurem_nugget)
-* Book
 * Brick (sb_core:brick)
 * Charcoal (sb_minerals:charcoal)
 * Cuprum Ingot (sb_minerals:cuprum_ingot)
