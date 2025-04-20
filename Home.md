@@ -160,7 +160,7 @@ Welcome to the tavin wiki!
   * Wild Strandflower (sb_farming:strandflower_wild)
 * Vines
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
-  * Hay Bale
+  * Hay Bale (sb_farming:hay_bale)
 
 ### Flower
 
