@@ -345,7 +345,7 @@ Welcome to the tavin wiki!
 * Binoculars
 * Book (sb_books:book)
   * Written Book (sb_books:book_written)
-* Clock
+* Chronometer
 * Compass
 * GPS
 * BLOCKED Name Tag
