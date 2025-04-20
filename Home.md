@@ -158,7 +158,7 @@ Welcome to the tavin wiki!
 * Spicecorn Crop (sb_farming:spicecorn_1, sb_farming:spicecorn_2, sb_farming:spicecorn_3, sb_farming:spicecorn_4, sb_farming:spicecorn_5, sb_farming:spicecorn_6, sb_farming:spicecorn_7, sb_farming:spicecorn_8)
 * Strandflower Crop (sb_farming:strandflower_1, sb_farming:strandflower_2, sb_farming:strandflower_3, sb_farming:strandflower_4, sb_farming:strandflower_5, sb_farming:strandflower_6, sb_farming:strandflower_7, sb_farming:strandflower_8)
   * Wild Strandflower (sb_farming:strandflower_wild)
-* Vines
+* Vines (sb_core:vines)
 * Wheat Crop (sb_farming:wheat_1, sb_farming:wheat_2, sb_farming:wheat_3, sb_farming:wheat_4, sb_farming:wheat_5, sb_farming:wheat_6, sb_farming:wheat_7, sb_farming:wheat_8)
   * Hay Bale (sb_farming:hay_bale)
 
@@ -211,8 +211,8 @@ Welcome to the tavin wiki!
 * BLOCKED Improvised Bomb
 * Jukebox
 * Ladders
-  * Ferrum Ladder
-  * Wooden Ladder
+  * Ferrum Ladder (sb_core:ladder_ferrum)
+  * Wooden Ladder (sb_core:ladder_wood)
 
 ### Technical/Mechanical
 * Doors
