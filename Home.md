@@ -430,8 +430,8 @@ Welcome to the tavin wiki!
 
 ### Dyes
 * White Dye (sb_dye:white)
-* Light Gray Dye (sb_dye:light_grey)
-* Gray Dye (sb_dye:grey)
+* Light Gray Dye (sb_dye:light_gray)
+* Gray Dye (sb_dye:gray)
 * Black Dye (sb_dye:black)
 * Brown Dye (sb_dye:brown)
 * Red Dye (sb_dye:red)
