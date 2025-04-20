@@ -82,7 +82,7 @@ Welcome to the tavin wiki!
     * Mossy Stone Brick Wall (sb_core:wall_stone_brick_mossy)
 
 ### Dyeable/Dyed
-* Wool Cloth
+* BLOCKED Wool Cloth
 * Strandflower Cloth
 * Carpet
 * Glass
@@ -176,7 +176,7 @@ Welcome to the tavin wiki!
 * Kelp
 
 ### Fauna/Related
-* Apis Nest
+* BLOCKED Apis Nest
 * Bone Block
 * Cobweb
 * Fossil Block
@@ -204,12 +204,11 @@ Welcome to the tavin wiki!
 * Sign
 
 ### Utilizable
-* Apis Hive
+* BLOCKED Apis Hive
 * Banners
 * Beds
 * Cauldron
-* Farmland
-* Improvised Bomb
+* BLOCKED Improvised Bomb
 * Jukebox
 * Ladders
   * Ferrum Ladder
@@ -267,15 +266,15 @@ Welcome to the tavin wiki!
 * Fishing Rod
 * Grenade
 * Guns
-  * CR-12 Shotgun
-  * CR-15 Rifle
-  * FP-19 Pistol
-  * FR-20 Rotary Cannon
-  * FC-37 Carbine
-  * CFC-38 RCWS
-  * FC-53 Carbine
-  * VFP-1118 Rifle
-  * VFS-2205 Pistol
+  * BLOCKED CR-12 Shotgun
+  * BLOCKED CR-15 Rifle
+  * BLOCKED FP-19 Pistol
+  * BLOCKED FR-20 Rotary Cannon
+  * BLOCKED FC-37 Carbine
+  * BLOCKED CFC-38 RCWS
+  * BLOCKED FC-53 Carbine
+  * BLOCKED VFP-1118 Rifle
+  * BLOCKED VFS-2205 Pistol
 * Hoe
 * Keycard
 * Pickaxe
@@ -307,29 +306,29 @@ Welcome to the tavin wiki!
 
 ### Armor/Wearable
 * Head
-  * Federation Trooper Helmet
-  * Fremian Helmet
-  * Leather Helmet
+  * BLOCKED Federation Trooper Helmet
+  * BLOCKED Fremian Helmet
+  * BLOCKED Leather Helmet
 * Chest
-  * Federation Trooper Chestplate
-  * Fremian Chestplate
-  * Leather Chestplate
+  * BLOCKED Federation Trooper Chestplate
+  * BLOCKED Fremian Chestplate
+  * BLOCKED Leather Chestplate
 * Legs
-  * Federation Trooper Leggings
-  * Fremian Leggings
-  * Leather Leggings
+  * BLOCKED Federation Trooper Leggings
+  * BLOCKED Fremian Leggings
+  * BLOCKED Leather Leggings
 * Feet
-  * Federation Trooper Boots
-  * Fremian Boots
-  * Leather Boots
+  * BLOCKED Federation Trooper Boots
+  * BLOCKED Fremian Boots
+  * BLOCKED Leather Boots
 * Shield
-  * Riot Shield
-  * Wooden Shield
+  * BLOCKED Riot Shield
+  * BLOCKED Wooden Shield
 
 ## Utilities
 ### Aesthetic
-* Armor Stand
-  * Locked Armor Stand
+* BLOCKED Armor Stand
+  * BLOCKED Locked Armor Stand
 * Item Frame
 * Painting
 
@@ -349,15 +348,15 @@ Welcome to the tavin wiki!
 * Clock
 * Compass
 * GPS
-* Name Tag
+* BLOCKED Name Tag
 
 ### Sound Drives
 
 ### Other utility
 * Bowl
 * Fertilizer
-* Lead
-* Saddle
+* BLOCKED Lead
+* BLOCKED Saddle
 
 ## Food
 ### Natural
@@ -389,16 +388,16 @@ Welcome to the tavin wiki!
   * Purple Adamas Crystal (sb_minerals:adamas_crystal_purple)
   * Red Adamas Crystal (sb_minerals:adamas_crystal_red)
   * Yellow Adamas Crystal (sb_minerals:adamas_crystal_yellow)
-* Bellus Hide
+* BLOCKED Bellus Hide
 * Bone
 * Clay Lump (sb_core:clay_lump)
 * Coal (sb_minerals:coal)
-* Eggs
-  * Pullum Egg
-* Feather
+* BLOCKED Eggs
+  * BLOCKED Pullum Egg
+* BLOCKED Feather
 * Flint (sb_core:flint)
-* Honeycomb
-* Leather
+* BLOCKED Honeycomb
+* BLOCKED Leather
 * Raw Aurum (sb_minerals:aurem_raw)
 * Raw Cuprum (sb_minerals:cuprum_raw)
 * Raw Ferrum (sb_minerals:ferrum_raw)
@@ -448,29 +447,29 @@ Welcome to the tavin wiki!
 
 ## Creative or commands only
 ### Creative only
-* Spawn Eggs
+* BLOCKED Spawn Eggs
 
 ### Commands only
 
 # Entities
 ## Mobs
 ### Passive
-* Bellus
-* Bovis
-* Felis
-* Mus
-* Porcus
-* Pullum
-* Schaap
-* Tavinite
-  * Trader
+* BLOCKED Bellus
+* BLOCKED Bovis
+* BLOCKED Felis
+* BLOCKED Mus
+* BLOCKED Porcus
+* BLOCKED Pullum
+* BLOCKED Schaap
+* BLOCKED Tavinite
+  * BLOCKED Trader
 
 ### Neutral
-* Apis
-* Tavinbear
+* BLOCKED Apis
+* BLOCKED Tavinbear
 
 ### Hostile
-* War Drone
+* BLOCKED War Drone
 
 ### Bosses
 
