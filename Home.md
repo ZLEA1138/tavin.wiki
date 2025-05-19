@@ -86,7 +86,6 @@ Welcome to the tavin wiki!
 * Carpet
 * Glass
 * Glass Pane
-* Wool
 
 ### Lighting
 * Candle
@@ -409,6 +408,7 @@ Welcome to the tavin wiki!
 * Strandflower (sb_farming:strandflower)
 * String (sb_core:string)
 * Wheat (sb_farming:wheat)
+* Wool
 
 ### Processed
 * Aereus Ingot (sb_minerals:aereus_ingot)
