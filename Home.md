@@ -83,8 +83,40 @@ Welcome to the tavin wiki!
 
 ### Dyeable/Dyed
 * Cloth
+  * White Cloth (sb_cloth:white)
+  * Light Gray Cloth (sb_cloth:light_gray)
+  * Gray Cloth (sb_cloth:gray)
+  * Black Cloth (sb_cloth:black)
+  * Brown Cloth (sb_cloth:brown)
+  * Red Cloth (sb_cloth:red)
+  * Orange Cloth (sb_cloth:orange)
+  * Yellow Cloth (sb_cloth:yellow)
+  * Light Green Cloth (sb_cloth:light_green)
+  * Green Cloth (sb_cloth:green)
+  * Cyan Cloth (sb_cloth:cyan)
+  * Light Blue Cloth (sb_cloth:light_blue)
+  * Blue Cloth (sb_cloth:blue)
+  * Purple Cloth (sb_cloth:purple)
+  * Magenta Cloth (sb_cloth:magenta)
+  * Pink Cloth (sb_cloth:pink)
 * Carpet
-* Glass
+* Glass (sb_core:glass)
+  * White Cloth (sb_core:glass_white)
+  * Light Gray Cloth (sb_core:glass_light_gray)
+  * Gray Cloth (sb_core:glass_gray)
+  * Black Cloth (sb_core:glass_black)
+  * Brown Cloth (sb_core:glass_brown)
+  * Red Cloth (sb_core:glass_red)
+  * Orange Cloth (sb_core:glass_orange)
+  * Yellow Cloth (sb_core:glass_yellow)
+  * Light Green Cloth (sb_core:glass_light_green)
+  * Green Cloth (sb_core:glass_green)
+  * Cyan Cloth (sb_core:glass_cyan)
+  * Light Blue Cloth (sb_core:glass_light_blue)
+  * Blue Cloth (sb_core:glass_blue)
+  * Purple Cloth (sb_core:glass_purple)
+  * Magenta Cloth (sb_core:glass_magenta)
+  * Pink Cloth (sb_core:glass_pink)
 * Glass Pane
 
 ### Lighting
