@@ -136,8 +136,8 @@ Welcome to the tavin wiki!
 * Glass Pane
 
 ### Lighting
-* Candle
-* Lantern
+* PAUSED Candle
+* PAUSED Lantern
 * Torch (sb_torch:torch)
 
 ## Natural
@@ -213,26 +213,26 @@ Welcome to the tavin wiki!
 
 ### Fungus
 * Mushrooms
-  * Brown Mushroom
-  * Red Mushroom
-  * White Mushroom
+  * PAUSED Brown Mushroom
+  * PAUSED Red Mushroom
+  * PAUSED White Mushroom
 
 ### Fauna & algae
-* Coral
-  * Dead Coral
-* Kelp
+* PAUSED Coral
+  * PAUSED Dead Coral
+* PAUSED Kelp
 
 ### Fauna/Related
 * BLOCKED Apis Nest
-* Bone Block
-* Cobweb
-* Fossil Block
+* PAUSED Bone Block
+* PAUSED Cobweb
+* PAUSED Fossil Block
 
 ### Fluid/Related
-* Ice
+* Ice (sb_core:ice)
 * Lava
-* Snow
-  * Slow Block
+* Snow (sb_core:snow)
+  * Slow Block (sb_core:snow_block)
 * Water (sb_core:water_source, sb_core:water_flowing)
 
 ### Non-physical
@@ -240,23 +240,23 @@ Welcome to the tavin wiki!
 
 ## Utility
 ### Interactable
-* Anvil
-* Barrel
+* PAUSED Anvil
+* PAUSED Barrel
 * Chest
   * Locked Chest
 * Crafting Table
-* Enhancing Table
+* PAUSED Enhancing Table
 * Furnace
-* Loom
+* PAUSED Loom
 * Sign
 
 ### Utilizable
 * BLOCKED Apis Hive
-* Banners
+* PAUSED Banners
 * Beds
-* Cauldron
+* PAUSED Cauldron
 * BLOCKED Improvised Bomb
-* Jukebox
+* PAUSED Jukebox
 * Ladders
   * Ferrum Ladder (sb_core:ladder_ferrum)
   * Wooden Ladder (sb_core:ladder_wood)
@@ -278,10 +278,10 @@ Welcome to the tavin wiki!
   * Suntree Fence Gate (sb_core:gate_suntree)
   * Taeda Fence Gate (sb_core:gate_taeda)
   * Wungu Fence Gate (sb_core:gate_wood)
-* Hopper
-* Rail
-  * Brake Rail
-  * Powered Rail
+* PAUSED Hopper
+* PAUSED Rail
+  * PAUSED Brake Rail
+  * PAUSED Powered Rail
 * Trapdoors
   * Ferrum Trapdoor (sb_doors:trapdoor_ferrum)
   * Wooden Trapdoor
@@ -294,8 +294,8 @@ Welcome to the tavin wiki!
 
 ## Creative or commands only
 ### Creative only
-* Barrier
-* Command Block
+* PAUSED Barrier
+* PAUSED Command Block
 
 ### Commands only
 
@@ -309,21 +309,21 @@ Welcome to the tavin wiki!
   * Ferrum Axe (sb_tools:axe_ferrum)
   * Aurem Axe (sb_tools:axe_aurem)
   * Wolfram Axe (sb_tools:axe_wolfram)
-* Bow
-* Fishing Rod
-* Grenade
+* PAUSED Bow
+* PAUSED Fishing Rod
+* PAUSED Grenade
 * Guns
-  * BLOCKED CR-12 Shotgun
-  * BLOCKED CR-15 Rifle
-  * BLOCKED FP-19 Pistol
-  * BLOCKED FR-20 Rotary Cannon
-  * BLOCKED FC-37 Carbine
-  * BLOCKED CFC-38 RCWS
-  * BLOCKED FC-53 Carbine
-  * BLOCKED VFP-1118 Rifle
-  * BLOCKED VFS-2205 Pistol
+  * PAUSED CR-12 Shotgun
+  * PAUSED CR-15 Rifle
+  * PAUSED FP-19 Pistol
+  * PAUSED FR-20 Rotary Cannon
+  * PAUSED FC-37 Carbine
+  * PAUSED CFC-38 RCWS
+  * PAUSED FC-53 Carbine
+  * PAUSED VFP-1118 Rifle
+  * PAUSED VFS-2205 Pistol
 * Hoe
-* Keycard
+* PAUSED Keycard
 * Pickaxe
   * Wooden Pickaxe (sb_tools:pick_wood)
   * Stone Pickaxe (sb_tools:pick_stone)
@@ -331,7 +331,7 @@ Welcome to the tavin wiki!
   * Ferrum Pickaxe (sb_tools:pick_ferrum)
   * Aurem Pickaxe (sb_tools:pick_aurem)
   * Wolfram Pickaxe (sb_tools:pick_wolfram)
-* Shears
+* PAUSED Shears
 * Shovel
   * Wooden Shovel (sb_tools:shovel_wood)
   * Stone Shovel (sb_tools:shovel_stone)
@@ -349,23 +349,23 @@ Welcome to the tavin wiki!
   * Wolfram Sword (sb_tools:sword_wolfram)
 
 ### Ammunition
-* Arrow
+* PAUSED Arrow
 
 ### Armor/Wearable
 * Head
-  * BLOCKED Federation Trooper Helmet
+  * BLOCKED Union Trooper Helmet
   * BLOCKED Fremian Helmet
   * BLOCKED Leather Helmet
 * Chest
-  * BLOCKED Federation Trooper Chestplate
+  * BLOCKED Union Trooper Chestplate
   * BLOCKED Fremian Chestplate
   * BLOCKED Leather Chestplate
 * Legs
-  * BLOCKED Federation Trooper Leggings
+  * BLOCKED Union Trooper Leggings
   * BLOCKED Fremian Leggings
   * BLOCKED Leather Leggings
 * Feet
-  * BLOCKED Federation Trooper Boots
+  * BLOCKED Union Trooper Boots
   * BLOCKED Fremian Boots
   * BLOCKED Leather Boots
 * Shield
@@ -376,8 +376,8 @@ Welcome to the tavin wiki!
 ### Aesthetic
 * BLOCKED Armor Stand
   * BLOCKED Locked Armor Stand
-* Item Frame
-* Painting
+* PAUSED Item Frame
+* PAUSED Painting
 
 ### Buckets
 * Bucket
@@ -436,7 +436,7 @@ Welcome to the tavin wiki!
   * Red Adamas Crystal (sb_minerals:adamas_crystal_red)
   * Yellow Adamas Crystal (sb_minerals:adamas_crystal_yellow)
 * BLOCKED Bellus Hide
-* Bone
+* PAUSED Bone
 * Clay Lump (sb_core:clay_lump)
 * Coal (sb_minerals:coal)
 * BLOCKED Eggs
@@ -456,7 +456,7 @@ Welcome to the tavin wiki!
 * Strandflower (sb_farming:strandflower)
 * String (sb_core:string)
 * Wheat (sb_farming:wheat)
-* Wool
+* BLOCKED Wool
 
 ### Processed
 * Aereus Ingot (sb_minerals:aereus_ingot)
@@ -467,10 +467,10 @@ Welcome to the tavin wiki!
 * Cuprum Ingot (sb_minerals:cuprum_ingot)
 * Ferrum Ingot (sb_minerals:ferrum_ingot)
 * Ferrum Nugget (sb_minerals:ferrum_nugget)
-* Glue
+* PAUSED Glue
 * Paper (sb_core:paper)
 * Stannum Ingot (sb_minerals:stannum_ingot)
-* Sugar
+* PAUSED Sugar
 * Uran Ingot (sb_minerals:uran_ingot)
 * Wolfram Ingot (sb_minerals:wolfram_ingot)
 
