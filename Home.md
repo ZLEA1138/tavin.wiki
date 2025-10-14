@@ -246,7 +246,7 @@ Welcome to the tavin wiki!
 
 ### Fluid/Related
 * Ice (sb_core:ice)
-* Lava
+* Lava (sb_core:lava_source, sb_core:lava_flowing)
 * Snow (sb_core:snow)
   * Slow Block (sb_core:snow_block)
 * Water (sb_core:water_source, sb_core:water_flowing)
