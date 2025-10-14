@@ -396,9 +396,9 @@ Welcome to the tavin wiki!
 * PAUSED Painting
 
 ### Buckets
-* Bucket
-* Lava Bucket
-* Water Bucket
+* Bucket (sb_bucket:bucket_empty)
+* Lava Bucket (sb_bucket:bucket_lava)
+* Water Bucket (sb_bucket:bucket_water)
 
 ### Bottles
 * Glass Bottle
