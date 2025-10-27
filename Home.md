@@ -133,7 +133,7 @@ Welcome to the tavin wiki!
   * Purple Glass (sb_core:glass_purple)
   * Magenta Glass (sb_core:glass_magenta)
   * Pink Glass (sb_core:glass_pink)
-* Glass Pane
+* Glass Pane (sb_core:glass_pane)
   * White Glass (sb_core:glass_pane_white)
   * Light Gray Glass (sb_core:glass_pane_light_gray)
   * Gray Glass (sb_core:glass_pane_gray)
@@ -175,7 +175,7 @@ Welcome to the tavin wiki!
 * Gravel (sb_core:gravel)
 * Mud (sb_core:mud)
 * Sand (sb_core:sand)
-  * Quicksand
+  * Quicksand (sb_core:quicksand)
 * Desert Sand (sb_core:sand_desert)
 
 ### Decorative rock
@@ -525,11 +525,22 @@ Welcome to the tavin wiki!
 * BLOCKED Tavinfowl
 * BLOCKED Sheep
 * BLOCKED Tavinite
-  * BLOCKED Trader
+  * BLOCKED Explorer
+  * BLOCKED Farmer
+  * BLOCKED Gunsmith
+  * BLOCKED Mechanic
+  * BLOCKED Scientist
+  * BLOCKED Tailor
+  * BLOCKED Toolsmith
 
 ### Neutral
 * BLOCKED Bee
 * BLOCKED Tavinbear
+* BLOCKED Defender
+  * BLOCKED Defender Captain
+  * BLOCKED Heavy Defender
+  * BLOCKED Defender Sniper
+  * BLOCKED Defender Scout
 
 ### Hostile
 * BLOCKED War Drone
