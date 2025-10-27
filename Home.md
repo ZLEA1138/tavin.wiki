@@ -252,7 +252,8 @@ Welcome to the tavin wiki!
 * Water (sb_core:water_source, sb_core:water_flowing)
 
 ### Non-physical
-* Fire
+* Fire (sb_fire:basic_flame)
+  * Permanent Fire (sb_fire:permanent_flame)
 
 ## Utility
 ### Interactable
@@ -355,7 +356,7 @@ Welcome to the tavin wiki!
   * Ferrum Shovel (sb_tools:shovel_ferrum)
   * Aurem Shovel (sb_tools:shovel_aurem)
   * Wolfram Shovel (sb_tools:shovel_wolfram)
-* Sparker
+* Sparker (sb_fire:sparker)
 * Sword
   * Wooden Sword (sb_tools:sword_wood)
   * Stone Sword (sb_tools:sword_stone)
