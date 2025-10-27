@@ -230,7 +230,7 @@ Welcome to the tavin wiki!
 ### Fungus
 * Mushrooms
   * PAUSED Brown Mushroom
-  * PAUSED Red Mushroom
+  * PAUSED Red Death Mushroom
   * PAUSED White Mushroom
 
 ### Fauna & algae
@@ -239,7 +239,7 @@ Welcome to the tavin wiki!
 * PAUSED Kelp
 
 ### Fauna/Related
-* BLOCKED Apis Nest
+* BLOCKED Bee Nest
 * PAUSED Bone Block
 * PAUSED Cobweb
 * PAUSED Fossil Block
@@ -267,7 +267,7 @@ Welcome to the tavin wiki!
 * Sign
 
 ### Utilizable
-* BLOCKED Apis Hive
+* BLOCKED Bee Hive
 * PAUSED Banners
 * Beds
 * PAUSED Cauldron
@@ -517,18 +517,18 @@ Welcome to the tavin wiki!
 # Entities
 ## Mobs
 ### Passive
-* BLOCKED Bellus
-* BLOCKED Bovis
-* BLOCKED Felis
-* BLOCKED Mus
-* BLOCKED Porcus
-* BLOCKED Pullum
-* BLOCKED Schaap
+* BLOCKED Rabbit
+* BLOCKED Cow
+* BLOCKED Cat
+* BLOCKED Mouse
+* BLOCKED Pig
+* BLOCKED Tavinfowl
+* BLOCKED Sheep
 * BLOCKED Tavinite
   * BLOCKED Trader
 
 ### Neutral
-* BLOCKED Apis
+* BLOCKED Bee
 * BLOCKED Tavinbear
 
 ### Hostile
