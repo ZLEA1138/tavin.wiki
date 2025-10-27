@@ -226,12 +226,19 @@ Welcome to the tavin wiki!
   * Hay Bale (sb_farming:hay_bale)
 
 ### Flower
+* Clematis (sb_flowers:clematis)
+* Dandelion (sb_flowers:dandelion)
+* Iris (sb_flowers:iris)
+* Marigold (sb_flowers:marigold)
+* Rose (sb_flowers:rose)
+* Star Tulip (sb_flowers:star_tulip)
+* Waterlily (sb_flowers:waterlily)
 
 ### Fungus
 * Mushrooms
-  * PAUSED Brown Mushroom
-  * PAUSED Red Death Mushroom
-  * PAUSED White Mushroom
+  * Brown Mushroom (sb_flowers:mushroom_brown)
+  * Red Death Mushroom (sb_flowers:mushroom_red)
+  * White Mushroom (sb_flowers:mushroom_white)
 
 ### Fauna & algae
 * PAUSED Coral
