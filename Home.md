@@ -347,6 +347,12 @@ Welcome to the tavin wiki!
   * PAUSED VFP-1118 Rifle
   * PAUSED VFS-2205 Pistol
 * Hoe
+  * Wooden Hoe (sb_tools:hoe_wood)
+  * Stone Hoe (sb_tools:hoe_stone)
+  * Aereus Hoe (sb_tools:hoe_aereus)
+  * Ferrum Hoe (sb_tools:hoe_ferrum)
+  * Aurem Hoe (sb_tools:hoe_aurem)
+  * Wolfram Hoe (sb_tools:hoe_wolfram)
 * PAUSED Keycard
 * Pickaxe
   * Wooden Pickaxe (sb_tools:pick_wood)
