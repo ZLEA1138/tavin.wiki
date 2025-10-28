@@ -270,7 +270,7 @@ Welcome to the tavin wiki!
   * Locked Chest (sb_core:chest_locked)
 * Crafting Table
 * PAUSED Enhancing Table
-* Furnace (sb_core:furnace, sb_core:furnace_active)
+* Furnace (sb_furnace:furnace, sb_furnace:furnace_active)
 * PAUSED Loom
 * Sign
 
