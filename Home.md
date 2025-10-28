@@ -266,8 +266,8 @@ Welcome to the tavin wiki!
 ### Interactable
 * PAUSED Anvil
 * PAUSED Barrel
-* Chest
-  * Locked Chest
+* Chest (sb_core:chest)
+  * Locked Chest (sb_core:chest_locked)
 * Crafting Table
 * PAUSED Enhancing Table
 * Furnace
@@ -353,7 +353,8 @@ Welcome to the tavin wiki!
   * Ferrum Hoe (sb_tools:hoe_ferrum)
   * Aurem Hoe (sb_tools:hoe_aurem)
   * Wolfram Hoe (sb_tools:hoe_wolfram)
-* PAUSED Keycard
+* Keycard (sb_keys:keycard)
+  * Skeleton Keycard (sb_keys:skeleton_keycard)
 * Pickaxe
   * Wooden Pickaxe (sb_tools:pick_wood)
   * Stone Pickaxe (sb_tools:pick_stone)
